@@ -1,0 +1,21 @@
+{
+  "raw_rows": 15011,
+  "dropped_empty_instruction": 0,
+  "dropped_empty_response": 0,
+  "dropped_duplicates": 203,
+  "dropped_prompt_too_long": 478,
+  "truncated_completions": 403,
+  "train_rows": 13608,
+  "val_rows": 722,
+  "category_counts": {
+    "brainstorming": 1757,
+    "classification": 2132,
+    "closed_qa": 1759,
+    "creative_writing": 695,
+    "general_qa": 2095,
+    "information_extraction": 1501,
+    "open_qa": 3683,
+    "summarization": 1186
+  },
+  "kept_rows": 14330
+}

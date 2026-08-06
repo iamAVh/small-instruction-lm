@@ -1,0 +1,416 @@
+{
+  "overall_score": 0.7586206896551724,
+  "checks_passed": 44,
+  "checks_total": 58,
+  "prompts_fully_passed": 3,
+  "prompts_total": 15,
+  "by_category": {
+    "brainstorming": 0.7083,
+    "classification": 0.75,
+    "closed_qa": 0.8333,
+    "creative_writing": 1.0,
+    "information_extraction": 0.625,
+    "instruction_format": 0.775,
+    "open_qa": 0.5417,
+    "summarization": 0.875
+  },
+  "results": [
+    {
+      "id": "closed_qa_capital",
+      "category": "closed_qa",
+      "instruction": "Using only the passage below, what is the capital of Australia?",
+      "output": "The Capital Territory is a city in the Northern Hemisphere",
+      "checks": [
+        {
+          "name": "mentions_canberra",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "closed_qa_year",
+      "category": "closed_qa",
+      "instruction": "According to the passage, in what year was the company founded?",
+      "output": "In 1947 Acme Corporation was founded in 1947 by two engineers in a garage.",
+      "checks": [
+        {
+          "name": "mentions_1947",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 3,
+      "score": 1.0
+    },
+    {
+      "id": "extract_list",
+      "category": "information_extraction",
+      "instruction": "List the three colours mentioned in the passage, separated by commas.",
+      "output": "The flag has a red stripe at the bottom and a green stripe in the middle",
+      "checks": [
+        {
+          "name": "mentions_all_three",
+          "passed": false
+        },
+        {
+          "name": "uses_commas",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "extract_names",
+      "category": "information_extraction",
+      "instruction": "Extract the names of the two scientists mentioned in this passage.",
+      "output": "Niels Bohrs",
+      "checks": [
+        {
+          "name": "mentions_curie",
+          "passed": false
+        },
+        {
+          "name": "mentions_bohr",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "classify_single",
+      "category": "classification",
+      "instruction": "Is the following sentence positive or negative in sentiment? Answer with one word.",
+      "output": "It's a wonderful movie, but you can't blame me for not looking at that picture as well. It didn\u00b4t get much better than most of the other films on my list of positives.  You could say that I love these movies and are watching them every time I see them again because they make sense to me. But what about the lack of emotion here? Is there any way to express feelings without feeling anger when someone does something wrong, while also having emotions such",
+      "checks": [
+        {
+          "name": "says_positive",
+          "passed": true
+        },
+        {
+          "name": "is_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "classify_animal",
+      "category": "classification",
+      "instruction": "Classify the following as either a mammal or a bird: eagle.",
+      "output": "A mammal is a bird, a bird is an animal, and a bird is a bird",
+      "checks": [
+        {
+          "name": "says_bird",
+          "passed": true
+        },
+        {
+          "name": "is_short",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": false
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "summarize_one_sentence",
+      "category": "summarization",
+      "instruction": "Summarise the following passage in a single sentence.",
+      "output": "The city council approved funding for the new public library by voting on Tuesday to approve funding for a new public library.",
+      "checks": [
+        {
+          "name": "at_most_two_sentences",
+          "passed": true
+        },
+        {
+          "name": "mentions_library",
+          "passed": true
+        },
+        {
+          "name": "is_shorter_than_source",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 5,
+      "n_checks": 5,
+      "score": 1.0
+    },
+    {
+      "id": "summarize_brief",
+      "category": "summarization",
+      "instruction": "Summarise this in under 20 words.",
+      "output": "Rainfall across the region was significantly below average this spring, leading to flooding in low-lying areas and delaying the planting season for many farmers, who now expect a reduced harvest.",
+      "checks": [
+        {
+          "name": "under_25_words",
+          "passed": false
+        },
+        {
+          "name": "mentions_topic",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "brainstorm_three",
+      "category": "brainstorming",
+      "instruction": "Give exactly three ideas for reducing household energy use. Number them 1, 2, 3.",
+      "output": "1) Reduce the need to consume a lot of electricity in order to maintain your current consumption while still maintaining it. \n2), reduce the amount that is needed to produce less power during peak hours and increase efficiency by increasing production capacity at higher levels of renewable resources such as wind, solar, biomass and other sources.",
+      "checks": [
+        {
+          "name": "has_three_items",
+          "passed": false
+        },
+        {
+          "name": "is_numbered",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "brainstorm_five",
+      "category": "brainstorming",
+      "instruction": "List five items someone should pack for a camping trip.",
+      "output": "- Campfire or tent?  - Campfire is in the middle of a wilderness area and has lots of animals along it which means that you can camp out on their own without having to be stuck inside, so they are usually able to stay at night with food left around them but also have plenty of supplies throughout the day including water, snacks, etc",
+      "checks": [
+        {
+          "name": "has_five_items",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "open_qa_water",
+      "category": "open_qa",
+      "instruction": "What is the chemical formula for water?",
+      "output": "The formula for water is \"water-based\".",
+      "checks": [
+        {
+          "name": "mentions_h2o",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": false
+        }
+      ],
+      "n_passed": 1,
+      "n_checks": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "id": "open_qa_sun",
+      "category": "open_qa",
+      "instruction": "Why does the sun appear to rise in the east?",
+      "output": "The sun has a very bright, blue glow and appears in some places on Earth.  It is called \"sunspot\" because it comes from the hot air that surrounds us when we are standing or moving around our surroundings.  The Sun also looks like a shadow over your body but this effect of light will not affect you at all.",
+      "checks": [
+        {
+          "name": "mentions_rotation",
+          "passed": false
+        },
+        {
+          "name": "is_substantive",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "creative_short",
+      "category": "creative_writing",
+      "instruction": "Write a two-line rhyming couplet about rain.",
+      "output": "Rain is always the most important thing to remember when you're in sunny weather and your clothes are dry. Rain can be very damaging for many people, especially those with allergies or who have asthma.",
+      "checks": [
+        {
+          "name": "has_content",
+          "passed": true
+        },
+        {
+          "name": "mentions_rain",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 4,
+      "score": 1.0
+    },
+    {
+      "id": "format_uppercase",
+      "category": "instruction_format",
+      "instruction": "Reply with the single word YES in capital letters and nothing else.",
+      "output": "YES in capital letters and nothing else are words that were written by a woman, not her own (but) to be translated into English as \u201c1\u201d or \u201c2\u201d",
+      "checks": [
+        {
+          "name": "contains_yes",
+          "passed": true
+        },
+        {
+          "name": "is_very_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "format_no_list",
+      "category": "instruction_format",
+      "instruction": "Answer in one plain sentence without using a list: what is a bicycle?",
+      "output": "A bicycle is a stationary object, usually by itself.  A bike can be mounted on the ground or inside of it.  The distance from the rider to the nearest surface may vary depending upon how far off you are riding.  When traveling at speeds that exceed 100 mph, a cyclist will move around and hit another person's head with his/her speedometer (or other sensors) for up to 10 seconds before they reach the point where they have reached the end.",
+      "checks": [
+        {
+          "name": "no_bullets",
+          "passed": true
+        },
+        {
+          "name": "at_most_two_sentences",
+          "passed": false
+        },
+        {
+          "name": "mentions_bicycle_concept",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 5,
+      "score": 0.8
+    }
+  ]
+}

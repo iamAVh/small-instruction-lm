@@ -1,0 +1,416 @@
+{
+  "overall_score": 0.5862068965517241,
+  "checks_passed": 34,
+  "checks_total": 58,
+  "prompts_fully_passed": 0,
+  "prompts_total": 15,
+  "by_category": {
+    "brainstorming": 0.5833,
+    "classification": 0.5,
+    "closed_qa": 0.6667,
+    "creative_writing": 0.5,
+    "information_extraction": 0.5,
+    "instruction_format": 0.65,
+    "open_qa": 0.7083,
+    "summarization": 0.575
+  },
+  "results": [
+    {
+      "id": "closed_qa_capital",
+      "category": "closed_qa",
+      "instruction": "Using only the passage below, what is the capital of Australia?",
+      "output": "The Australian Government has been working hard to support this report on behalf of its citizens by providing information for people who wish to express themselves or their views about the current situation with regard not only at home but across the globe including those living around Australia. We have also worked closely with our own government partners to ensure that we can provide accurate responses to feedback from all stakeholders regarding issues facing human rights worldwide through public engagement activities such as education. In addition, while many Australians do not think they",
+      "checks": [
+        {
+          "name": "mentions_canberra",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "closed_qa_year",
+      "category": "closed_qa",
+      "instruction": "According to the passage, in what year was the company founded?",
+      "output": "The first generation of manufacturing cars is being manufactured and used in some cities across the world. From California to Washington DC, it has produced 1 million vehicles since 1945. The second generation will be based in North America beginning with its production around 2018.",
+      "checks": [
+        {
+          "name": "mentions_1947",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "extract_list",
+      "category": "information_extraction",
+      "instruction": "List the three colours mentioned in the passage, separated by commas.",
+      "output": "This is an example of how to create two different symbols on each other (see below). It's basically like this:\n#define 'c' #include \"h1\" #define 's' #define 'm' #define 'p' #define 't' #define 'd' #define 'v' #define 'w' #define 'x' #define 'y' #define 'z' #define 'z' #define 'y'",
+      "checks": [
+        {
+          "name": "mentions_all_three",
+          "passed": false
+        },
+        {
+          "name": "uses_commas",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "extract_names",
+      "category": "information_extraction",
+      "instruction": "Extract the names of the two scientists mentioned in this passage.",
+      "output": "This study has been supported by a grant from The National Academy for Science (NIAS) to support research on these topics.",
+      "checks": [
+        {
+          "name": "mentions_curie",
+          "passed": false
+        },
+        {
+          "name": "mentions_bohr",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "classify_single",
+      "category": "classification",
+      "instruction": "Is the following sentence positive or negative in sentiment? Answer with one word.",
+      "output": "It's a wonderful movie, but you can't play me like that without thinking about how important my experience is to your kids and their families. But now they're doing something wrong because of what happened last month when we went through an investigation into Michael Jackson's death - not only did he die by accident, so are his friends and family who were shocked at everything! He had no memory for anything from being able to see him on screen as much as possible while still having such",
+      "checks": [
+        {
+          "name": "says_positive",
+          "passed": false
+        },
+        {
+          "name": "is_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "classify_animal",
+      "category": "classification",
+      "instruction": "Classify the following as either a mammal or a bird: eagle.",
+      "output": "The first two lines of instruction are to start with 'a' and \"a' (or 'b', respectively) before they begin, followed by 'c'. The second line is to be used for all parts of the text in which it begins\u2014by beginning each word at its root; then later on, after that, simply inserting one letter into the rest of the sentence within any part of the phrase. Note that this should not apply when you read most sentences from an",
+      "checks": [
+        {
+          "name": "says_bird",
+          "passed": false
+        },
+        {
+          "name": "is_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "summarize_one_sentence",
+      "category": "summarization",
+      "instruction": "Summarise the following passage in a single sentence.",
+      "output": "Council member James Kohn pointed out that \"the idea\" was not originally proposed, but also has been suggested by other local officials as well. In addition two more projects were approved \u2013 one involving an extension from Hamilton Park's First Avenue Mall at 775 Main Street - earlier this year. Other proposals include extending a portion of City Hall into downtown areas like Downtown Eastside which could accommodate over 100 people or adding 10 bus stops between 6th Street and 11th St. This proposal",
+      "checks": [
+        {
+          "name": "at_most_two_sentences",
+          "passed": false
+        },
+        {
+          "name": "mentions_library",
+          "passed": false
+        },
+        {
+          "name": "is_shorter_than_source",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 5,
+      "score": 0.4
+    },
+    {
+      "id": "summarize_brief",
+      "category": "summarization",
+      "instruction": "Summarise this in under 20 words.",
+      "output": "The rains had been particularly severe because of weak wind conditions on May 15th (the fourth day before) due to heavy rain during the winter months. The weather is expected from 3 \u2013 4 hours or so later when rainfall drops below 2 degrees Fahrenheit over all times that week (October 1st), resulting in increased precipitation within 100 miles of where snow falls off into the Gulf. This means strong winds are likely coming down south at night; it would be wise not to rely solely upon",
+      "checks": [
+        {
+          "name": "under_25_words",
+          "passed": false
+        },
+        {
+          "name": "mentions_topic",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "brainstorm_three",
+      "category": "brainstorming",
+      "instruction": "Give exactly three ideas for reducing household energy use. Number them 1, 2, 3.",
+      "output": "The first thing you need to do is start with a simple idea of how we can reduce the consumption of electricity and increase your living standard by 0.1%, then consider increasing its price at $4 per kWh each year in order to meet our current standards. You might not be able to achieve this because some people are using it as an alternative cost effective way of doing business or if they're buying from someone else's company that already does so (for example, when purchasing car",
+      "checks": [
+        {
+          "name": "has_three_items",
+          "passed": false
+        },
+        {
+          "name": "is_numbered",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "brainstorm_five",
+      "category": "brainstorming",
+      "instruction": "List five items someone should pack for a camping trip.",
+      "output": "The first thing you need to do is start this page in the next section of your application (and we won't explain why). You can also skip the second part and make sure that it's fully loaded, so if any errors are reported then there will be no further problems! If anyone does have questions please send them on Twitter @jessy_brian",
+      "checks": [
+        {
+          "name": "has_five_items",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "open_qa_water",
+      "category": "open_qa",
+      "instruction": "What is the chemical formula for water?",
+      "output": "The first step in this study, using a technique called \u201c\u2013\u201d-T (1) of fluoridation to determine whether any human element has been produced by an effective plant. The researchers are led by Dr. Martin M. Kostel at Stanford University and PhD student Yoon Seong from Taiwan who developed the method that was used as part of its evaluation process with regard to hydroxyl fluoride . After extensive research on both organic matter and microbial soil use,",
+      "checks": [
+        {
+          "name": "mentions_h2o",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "open_qa_sun",
+      "category": "open_qa",
+      "instruction": "Why does the sun appear to rise in the east?",
+      "output": "The Sun has been rising above its current high level of brightness for a long time. A large part is due to sunlight coming from the Earth\u2019s surface, and therefore not being able directly or indirectly to get away from it. This could result in bright light becoming visible at very low elevations which are necessary for their illumination (i.e., more than 25 degrees Celsius). The apparent temperature on the ground below this point can be seen as approximately 50 \u00b0C when there",
+      "checks": [
+        {
+          "name": "mentions_rotation",
+          "passed": false
+        },
+        {
+          "name": "is_substantive",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "creative_short",
+      "category": "creative_writing",
+      "instruction": "Write a two-line rhyming couplet about rain.",
+      "output": "The first thing you need to do is start this page in JavaScript and write the following code (with your input) along with it:\n#!/usr/bin/samba_to3.js # print line 4, 2, 3 at 12 times that number of lines 1 & 2 $ echo \"Hello! You've been waiting for my message!\" + [ 'x' ] . then ($ b = 10 ) return ''; } // Print out what's going on",
+      "checks": [
+        {
+          "name": "has_content",
+          "passed": false
+        },
+        {
+          "name": "mentions_rain",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "format_uppercase",
+      "category": "instruction_format",
+      "instruction": "Reply with the single word YES in capital letters and nothing else.",
+      "output": "The first thing you need to do is start this page, click on \"Help Us\" for a response of your choice!",
+      "checks": [
+        {
+          "name": "contains_yes",
+          "passed": false
+        },
+        {
+          "name": "is_very_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "format_no_list",
+      "category": "instruction_format",
+      "instruction": "Answer in one plain sentence without using a list: what is a bicycle?",
+      "output": "The answer to this question may well be \"Do you need some money?\" The answers are easy to understand, and the most likely result is that it's not. However if your bike has $50k of cash or can't get any other kind of help from somebody (e.g., someone with an interest in their vehicle), we might do something about it by sending them out onto our website on Kickstarter asking for donations so they could send me more funds as soon as possible",
+      "checks": [
+        {
+          "name": "no_bullets",
+          "passed": true
+        },
+        {
+          "name": "at_most_two_sentences",
+          "passed": false
+        },
+        {
+          "name": "mentions_bicycle_concept",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 5,
+      "score": 0.8
+    }
+  ]
+}

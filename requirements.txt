@@ -1,0 +1,38 @@
+# Exact versions this project was developed and tested against.
+#
+# IMPORTANT -- torch must come from the CUDA 12.8 wheel index. The default PyPI
+# wheel does not carry sm_120 kernels, so it silently falls back to CPU (or fails)
+# on Blackwell-class cards:
+#
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.11.0
+#   pip install -r requirements.txt
+#
+# For CPU-only or older CUDA, install the matching torch build first and the rest of
+# this file is unchanged.
+
+torch==2.11.0
+transformers==5.14.1
+datasets==5.0.1
+accelerate==1.14.0
+peft==0.20.0
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface-hub==1.25.1
+numpy==2.5.1
+pyarrow==25.0.0
+matplotlib==3.11.1
+
+# tests
+pytest==9.1.1
+
+# --- stretch goals -----------------------------------------------------------
+# Needed only for the optional extras; the five required components and the full
+# test suite run without them.
+#
+# bitsandbytes ships CUDA kernels only and has no macOS wheel, so it is gated by
+# platform -- without the marker, `pip install -r requirements.txt` fails outright on
+# a Mac. Only `src.evaluation.quantize_eval` needs it; everything else runs anywhere.
+bitsandbytes==0.50.0; sys_platform == "linux"   # INT8/INT4 quantisation
+gradio==6.21.0                                   # interactive demo UI
+
+# The RAG layer has no extra dependency -- BM25 is implemented in src/rag/retriever.py.

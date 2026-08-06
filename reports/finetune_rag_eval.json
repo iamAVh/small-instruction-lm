@@ -1,0 +1,1429 @@
+{
+  "checkpoint": "artifacts/finetune/final",
+  "corpus_passages": 3965,
+  "n_examples": 200,
+  "top_k": 3,
+  "retrieval": {
+    "recall_at_3": 0.875,
+    "recall_at_1": 0.76
+  },
+  "conditions": {
+    "no_context": {
+      "loss": 3.248592972394858,
+      "perplexity": 25.75407771392652,
+      "n_tokens": 13555
+    },
+    "retrieved": {
+      "loss": 2.639580052139046,
+      "perplexity": 14.00732002833819,
+      "n_tokens": 13555
+    },
+    "oracle": {
+      "loss": 1.9695778698993318,
+      "perplexity": 7.167650168753965,
+      "n_tokens": 13555
+    }
+  },
+  "per_example": [
+    {
+      "instruction": "Without directly quoting from the text, give me a summary of the second home controversy in Gwynedd, Wales.",
+      "category": "summarization",
+      "no_context": 3.6557141755756577,
+      "retrieved": 3.7475457442434212,
+      "oracle": 3.0954461348684212
+    },
+    {
+      "instruction": "What was the first road trip after Elson joined Indiana University?",
+      "category": "closed_qa",
+      "no_context": 4.126846715023643,
+      "retrieved": 5.03912353515625,
+      "oracle": 1.7969263980263157
+    },
+    {
+      "instruction": "Given the paragraph, what is the term budgie smuggler colloquially use to describe?",
+      "category": "closed_qa",
+      "no_context": 3.102391560872396,
+      "retrieved": 3.102391560872396,
+      "oracle": 1.6613861719767253
+    },
+    {
+      "instruction": "Is the glass ceiling real?",
+      "category": "closed_qa",
+      "no_context": 3.9564736855996623,
+      "retrieved": 4.052611479888091,
+      "oracle": 3.193566605851457
+    },
+    {
+      "instruction": "What are the different type of coats of dogs?",
+      "category": "summarization",
+      "no_context": 3.078101052178277,
+      "retrieved": 2.26100836859809,
+      "oracle": 2.1856214735243054
+    },
+    {
+      "instruction": "Please give me  the potential implications of overfitting described in the following text",
+      "category": "summarization",
+      "no_context": 3.3206024169921875,
+      "retrieved": 3.580400420398247,
+      "oracle": 1.0744554473132621
+    },
+    {
+      "instruction": "What sound was 'This Mortal Coil' known for?",
+      "category": "closed_qa",
+      "no_context": 3.298073577880859,
+      "retrieved": 1.2976534525553385,
+      "oracle": 1.2984607696533204
+    },
+    {
+      "instruction": "Who is the largest coatings company in the world by revenue?",
+      "category": "closed_qa",
+      "no_context": 3.8022850581577847,
+      "retrieved": 0.7700068610055106,
+      "oracle": 0.5819595881870815
+    },
+    {
+      "instruction": "Given a reference text about Apple, what tactics did Steve Jobs use to help the company recover?",
+      "category": "closed_qa",
+      "no_context": 3.176844443044355,
+      "retrieved": 3.176844443044355,
+      "oracle": 2.475192654517389
+    },
+    {
+      "instruction": "Given this paragraph, how many public high schools are in Arlington, Virginia?",
+      "category": "closed_qa",
+      "no_context": 0.9728840192159017,
+      "retrieved": 0.968819777170817,
+      "oracle": 1.0350356896718342
+    },
+    {
+      "instruction": "Who designed the South African Class 15E 4-8-2 locomotive?",
+      "category": "summarization",
+      "no_context": 1.7076672946705538,
+      "retrieved": 0.657498415778665,
+      "oracle": 0.702150681439568
+    },
+    {
+      "instruction": "Extract the population of Teodor\u00f3w from the following text.",
+      "category": "information_extraction",
+      "no_context": 2.1940340314592635,
+      "retrieved": 1.2957897186279297,
+      "oracle": 1.0763954435076033
+    },
+    {
+      "instruction": "From the passage provided, extract the second studio album that Taylor Swift released.",
+      "category": "information_extraction",
+      "no_context": 5.282189687093099,
+      "retrieved": 1.1817328929901123,
+      "oracle": 1.1817328929901123
+    },
+    {
+      "instruction": "How old is the Earth?",
+      "category": "information_extraction",
+      "no_context": 1.664215781471946,
+      "retrieved": 2.183203610506925,
+      "oracle": 1.0371238535100764
+    },
+    {
+      "instruction": "From the passage mention the different educational institutions which Musk attended. Display the results in comma separated format.",
+      "category": "information_extraction",
+      "no_context": 4.017946397936022,
+      "retrieved": 4.279305947793497,
+      "oracle": 0.9212258828652872
+    },
+    {
+      "instruction": "What is a data warehouse and how are they used?",
+      "category": "summarization",
+      "no_context": 3.3985001700265065,
+      "retrieved": 2.194516590663365,
+      "oracle": 2.194516590663365
+    },
+    {
+      "instruction": "Who is Octavia Butler?",
+      "category": "closed_qa",
+      "no_context": 3.282573699951172,
+      "retrieved": 2.2169551849365234,
+      "oracle": 2.2169551849365234
+    },
+    {
+      "instruction": "What is WestWorld?",
+      "category": "information_extraction",
+      "no_context": 3.2392901796283144,
+      "retrieved": 2.8146534929371843,
+      "oracle": 2.8146534929371843
+    },
+    {
+      "instruction": "Given a reference text about In the House, when was it originally on TV and what channel played it?",
+      "category": "closed_qa",
+      "no_context": 2.1998678354116588,
+      "retrieved": 2.8864881075345554,
+      "oracle": 1.0632061591515174
+    },
+    {
+      "instruction": "How many boilers did Juvenal have?",
+      "category": "information_extraction",
+      "no_context": 6.208108901977539,
+      "retrieved": 7.713384628295898,
+      "oracle": 7.713384628295898
+    },
+    {
+      "instruction": "How did Frank Stagg die?",
+      "category": "summarization",
+      "no_context": 2.0600043705531528,
+      "retrieved": 1.7420039858136858,
+      "oracle": 1.7558204105922155
+    },
+    {
+      "instruction": "Extract out some details about Hair of the Dog Brewing Company brewery from given paragraph",
+      "category": "summarization",
+      "no_context": 3.101916241389449,
+      "retrieved": 0.4295865540863365,
+      "oracle": 0.3960703367828041
+    },
+    {
+      "instruction": "What is an oligopoly?",
+      "category": "summarization",
+      "no_context": 3.253304890223912,
+      "retrieved": 3.253304890223912,
+      "oracle": 2.967557634626116
+    },
+    {
+      "instruction": "Who is Paul Cezanne?",
+      "category": "summarization",
+      "no_context": 2.610576336200421,
+      "retrieved": 3.1255099956805887,
+      "oracle": 1.3628711700439453
+    },
+    {
+      "instruction": "How to skip rope?",
+      "category": "closed_qa",
+      "no_context": 3.284182986697635,
+      "retrieved": 3.3550673476210586,
+      "oracle": 3.2297085598782376
+    },
+    {
+      "instruction": "Summarise the ways an employer can find workers using the given text as a reference",
+      "category": "summarization",
+      "no_context": 3.9741260425464526,
+      "retrieved": 2.564687780431799,
+      "oracle": 2.564687780431799
+    },
+    {
+      "instruction": "When was \"I'm Just a Singer (In a Rock and Roll Band)\" released?",
+      "category": "closed_qa",
+      "no_context": 1.9205433915301067,
+      "retrieved": 0.32283159581626336,
+      "oracle": 0.33075723415467795
+    },
+    {
+      "instruction": "What is Sarisari\u00f1ama?",
+      "category": "information_extraction",
+      "no_context": 3.381010758249383,
+      "retrieved": 0.6306535821211966,
+      "oracle": 0.6306535821211966
+    },
+    {
+      "instruction": "Based on the reference text, provide a summary of how the monthly benefit amount for social security is calculated.",
+      "category": "summarization",
+      "no_context": 3.0433408822586285,
+      "retrieved": 3.0835546237319265,
+      "oracle": 2.1723491611765393
+    },
+    {
+      "instruction": "Extract the names of the cities and rank them in alphabetical order?",
+      "category": "information_extraction",
+      "no_context": 1.814910888671875,
+      "retrieved": 2.206869686351103,
+      "oracle": 1.8717507755055147
+    },
+    {
+      "instruction": "Given this paragraph about the Republic of Finland becoming a member of the North Atlantic Treaty Organisation (NATO) what year did it start a formal relations with NATO?",
+      "category": "closed_qa",
+      "no_context": 3.0107379292332848,
+      "retrieved": 2.3572985626930416,
+      "oracle": 2.393682080645894
+    },
+    {
+      "instruction": "What is Chromosomal Deletion Syndrome?",
+      "category": "summarization",
+      "no_context": null,
+      "retrieved": null,
+      "oracle": null
+    },
+    {
+      "instruction": "If each client was served by the same number of professionals, how many professionals (round to one decimal place) would each client be served by?",
+      "category": "closed_qa",
+      "no_context": 4.395140938136889,
+      "retrieved": 4.536084382430367,
+      "oracle": 4.301974420962126
+    },
+    {
+      "instruction": "List all the organisations mentioned in this paragraph on the history of the Java programming language, as a comma separated list.",
+      "category": "information_extraction",
+      "no_context": 1.9438230341131038,
+      "retrieved": 3.9867408058860083,
+      "oracle": 2.5388738458806817
+    },
+    {
+      "instruction": "Based on this paragraph, what was Joe Biden's mother's maiden's name, what city was he born in, how many siblings did he have growing up, and what religion was he as a child?",
+      "category": "closed_qa",
+      "no_context": 2.1784316728699884,
+      "retrieved": 2.362402574071344,
+      "oracle": 2.362402574071344
+    },
+    {
+      "instruction": "Who did Stafford throw touchdown passes to in Super Bowl LV?",
+      "category": "closed_qa",
+      "no_context": 2.573711773296734,
+      "retrieved": 1.70330590600366,
+      "oracle": 1.70330590600366
+    },
+    {
+      "instruction": "Extract the Greek cities mentioned in the below text and list them from smallest to largest",
+      "category": "information_extraction",
+      "no_context": 2.76229248046875,
+      "retrieved": 3.5421627044677733,
+      "oracle": 3.120484161376953
+    },
+    {
+      "instruction": "Summarize the interesting points about Arc'teryx",
+      "category": "summarization",
+      "no_context": 3.907772488064236,
+      "retrieved": 4.0208205234857255,
+      "oracle": 2.854391027379919
+    },
+    {
+      "instruction": "Given this paragraph about Bichon Fris\u00e9,  where did this dog breed originate?",
+      "category": "closed_qa",
+      "no_context": 3.6430022410857372,
+      "retrieved": 1.8116893279246795,
+      "oracle": 1.6867413643078926
+    },
+    {
+      "instruction": "List 10 highest-grossing actors in the world.",
+      "category": "closed_qa",
+      "no_context": 3.0453846066497094,
+      "retrieved": 2.205313951866175,
+      "oracle": 2.2261784448972177
+    },
+    {
+      "instruction": "Spanish patatas bravas are potatoes served with a red sauce made with tomatoes and chilis. Could patatas bravas have existed in 1490?",
+      "category": "closed_qa",
+      "no_context": 2.4198923110961914,
+      "retrieved": 2.4700422286987305,
+      "oracle": 2.473600387573242
+    },
+    {
+      "instruction": "From the passage provided, extract the diameter of eukaryotic ribosomes.",
+      "category": "information_extraction",
+      "no_context": 2.0718730290730796,
+      "retrieved": 0.6286577383677164,
+      "oracle": 0.6286577383677164
+    },
+    {
+      "instruction": "What is the Six Flags Great Escape Lodge",
+      "category": "summarization",
+      "no_context": 2.4849057081269055,
+      "retrieved": 0.07171593061307581,
+      "oracle": 0.07171593061307581
+    },
+    {
+      "instruction": "Using the following text, extract the last 3 CEO's. Place them in a bullet list in order of current to least current.",
+      "category": "information_extraction",
+      "no_context": 4.6401669428898735,
+      "retrieved": 4.8309813279372,
+      "oracle": 2.469982440655048
+    },
+    {
+      "instruction": "From the passage provided, extract the names of elementary particles and arrange them in alphabetical order",
+      "category": "information_extraction",
+      "no_context": 2.256177993047805,
+      "retrieved": 1.1804023016066778,
+      "oracle": 1.1804023016066778
+    },
+    {
+      "instruction": "What did Deneen do in her teens?",
+      "category": "closed_qa",
+      "no_context": 2.902186393737793,
+      "retrieved": 0.6841367483139038,
+      "oracle": 0.6183015704154968
+    },
+    {
+      "instruction": "Which french football player is considered one of the best strikers of all time?",
+      "category": "closed_qa",
+      "no_context": 2.251051902770996,
+      "retrieved": 2.494884729385376,
+      "oracle": 2.3763649463653564
+    },
+    {
+      "instruction": "What caused the Global Financial Crises?",
+      "category": "summarization",
+      "no_context": 3.4912885112147176,
+      "retrieved": 3.579463441910282,
+      "oracle": 2.913754567792339
+    },
+    {
+      "instruction": "According to the given paragraph, how do convolutional neural networks avoid overfitting in machine learning?",
+      "category": "summarization",
+      "no_context": 2.851042005750868,
+      "retrieved": 2.9666084713406033,
+      "oracle": 2.1064041985405817
+    },
+    {
+      "instruction": "Why was Tingri important for Nepalese people based on the following text?",
+      "category": "information_extraction",
+      "no_context": 3.648960658482143,
+      "retrieved": 3.648960658482143,
+      "oracle": 1.4545452662876674
+    },
+    {
+      "instruction": "What is the difference between Parthian and Arsacid Empire?",
+      "category": "information_extraction",
+      "no_context": 3.5467522803773273,
+      "retrieved": 3.109530834441489,
+      "oracle": 3.109530834441489
+    },
+    {
+      "instruction": "From the given passage, write down some interesting points on butterflies",
+      "category": "summarization",
+      "no_context": 3.337041996451965,
+      "retrieved": 1.9597503795373907,
+      "oracle": 1.9597503795373907
+    },
+    {
+      "instruction": "Please summarize the history of the development of Roche Percee based on this article",
+      "category": "summarization",
+      "no_context": 3.277005876813616,
+      "retrieved": 2.4159399255529626,
+      "oracle": 2.3423251858005276
+    },
+    {
+      "instruction": "From the given text, list some of the accomplishments of pitcher Mariano Rivera in his baseball career, in a comma-separated list.",
+      "category": "information_extraction",
+      "no_context": 3.5354674368193657,
+      "retrieved": 3.6421890258789062,
+      "oracle": 1.8829314491965554
+    },
+    {
+      "instruction": "How many cities in Lithuania are larger than Neris?",
+      "category": "closed_qa",
+      "no_context": 2.718708292643229,
+      "retrieved": 2.703618367513021,
+      "oracle": 2.556940205891927
+    },
+    {
+      "instruction": "find the country that had wars with Egypt, and country that formed an ally to Egypt",
+      "category": "information_extraction",
+      "no_context": 3.4435184185321512,
+      "retrieved": 3.554889385516827,
+      "oracle": 3.6381381108210635
+    },
+    {
+      "instruction": "Given a reference text about combat readiness, tell me which troops are kept most ready for combat.",
+      "category": "closed_qa",
+      "no_context": 3.3015706679400276,
+      "retrieved": 1.343013090245864,
+      "oracle": 1.343013090245864
+    },
+    {
+      "instruction": "What quality is common among all of Ingersoll's positions held within the Navy?",
+      "category": "summarization",
+      "no_context": 2.0875828082744894,
+      "retrieved": 1.650515629695012,
+      "oracle": 1.5750920222355769
+    },
+    {
+      "instruction": "If the Curated Golden Square was built as planned, what would the average cost (rounded to the nearest dollar) per square foot have been?",
+      "category": "closed_qa",
+      "no_context": 2.885943821498326,
+      "retrieved": 2.9745040166945684,
+      "oracle": 2.9860338483537947
+    },
+    {
+      "instruction": "What is High-functioning autism?",
+      "category": "closed_qa",
+      "no_context": 3.384358835744334,
+      "retrieved": 3.384358835744334,
+      "oracle": 0.08612195738069303
+    },
+    {
+      "instruction": "Using examples taken from the text give me a summary of why the Boston Marathon is well known.",
+      "category": "summarization",
+      "no_context": 2.641534193506781,
+      "retrieved": 2.6528403803987324,
+      "oracle": 1.85245096458579
+    },
+    {
+      "instruction": "Why are cats so picky about what they eat?",
+      "category": "summarization",
+      "no_context": 2.9663260323660716,
+      "retrieved": 3.0455230228484624,
+      "oracle": 2.2693350655691966
+    },
+    {
+      "instruction": "Which company constructed the Japanese submarine Yu 12?",
+      "category": "closed_qa",
+      "no_context": 2.5924599591423485,
+      "retrieved": 1.158654156853171,
+      "oracle": 1.158654156853171
+    },
+    {
+      "instruction": "given the plot of 1985 hit Back to the future, how could Marty McFly have avoided having to reconcile his mother and father in order to save his life?",
+      "category": "closed_qa",
+      "no_context": 3.1330747604370117,
+      "retrieved": 3.1616172790527344,
+      "oracle": 2.537097930908203
+    },
+    {
+      "instruction": "Given this paragraph about Kobe beef, tell me what type of cattle it is from",
+      "category": "closed_qa",
+      "no_context": 2.795254135131836,
+      "retrieved": 1.1239368438720703,
+      "oracle": 0.9217667579650879
+    },
+    {
+      "instruction": "What are the main components of Apache Spark based on the paragraph?",
+      "category": "closed_qa",
+      "no_context": 3.051870346069336,
+      "retrieved": 3.189703369140625,
+      "oracle": 2.312947463989258
+    },
+    {
+      "instruction": "What is disadvantage of naive algorithm of simple random sampling?",
+      "category": "closed_qa",
+      "no_context": 3.1790378093719482,
+      "retrieved": 0.44503307342529297,
+      "oracle": 0.44503307342529297
+    },
+    {
+      "instruction": "Why Rafael Nadal succeeds on clay?",
+      "category": "summarization",
+      "no_context": 3.6758155952065676,
+      "retrieved": 3.0868515790519067,
+      "oracle": 3.0868515790519067
+    },
+    {
+      "instruction": "What does fasting mean?",
+      "category": "closed_qa",
+      "no_context": 2.786287161020132,
+      "retrieved": 0.39052908237163836,
+      "oracle": 0.4157189956078163
+    },
+    {
+      "instruction": "List all the names of people mentioned in this passage.  Use a numbered list.",
+      "category": "information_extraction",
+      "no_context": 4.472600936889648,
+      "retrieved": 4.402527236938477,
+      "oracle": 0.9684467315673828
+    },
+    {
+      "instruction": "Can you please share some context on Figure skating using the passage given as a reference",
+      "category": "summarization",
+      "no_context": 3.427250733849598,
+      "retrieved": 3.286816334863852,
+      "oracle": 1.7370230691474782
+    },
+    {
+      "instruction": "What happened at the height of the American revolution?",
+      "category": "summarization",
+      "no_context": 3.8946017561287714,
+      "retrieved": 2.6530712610003593,
+      "oracle": 2.6530712610003593
+    },
+    {
+      "instruction": "What are the 9 locations of Dick's Drive In restaurants?",
+      "category": "summarization",
+      "no_context": 3.1291057880108175,
+      "retrieved": 3.2461148775540867,
+      "oracle": 2.302644582895132
+    },
+    {
+      "instruction": "Summarize what Harry Potter is about",
+      "category": "summarization",
+      "no_context": 2.037820579892113,
+      "retrieved": 2.1379034133184525,
+      "oracle": 0.48292759486607145
+    },
+    {
+      "instruction": "From the passage identify the type of medications used to treat infections. Display the results in comma separated format.",
+      "category": "information_extraction",
+      "no_context": 3.910414377848307,
+      "retrieved": 0.6823605219523112,
+      "oracle": 0.6823605219523112
+    },
+    {
+      "instruction": "Which era of counterculture were the Beatles pivotal to?",
+      "category": "closed_qa",
+      "no_context": 2.5695281395545373,
+      "retrieved": 0.9325779401339017,
+      "oracle": 0.9349156893216647
+    },
+    {
+      "instruction": "Given this reference text, in which year was the youth novel by R.M. Ballantyne - which inspired Golding's first novel - written?",
+      "category": "closed_qa",
+      "no_context": 3.3032875061035156,
+      "retrieved": 1.504532019297282,
+      "oracle": 1.504532019297282
+    },
+    {
+      "instruction": "Given a reference text about Janne Mortil, tell me what she is most known for.",
+      "category": "closed_qa",
+      "no_context": 3.0611146291097007,
+      "retrieved": 3.0611146291097007,
+      "oracle": 1.5506855646769206
+    },
+    {
+      "instruction": "From the given text, Provide some info regarding consistory",
+      "category": "summarization",
+      "no_context": 3.0519419702990302,
+      "retrieved": 1.9390703398605873,
+      "oracle": 1.9390703398605873
+    },
+    {
+      "instruction": "From which countries is  the aurora australis visible?",
+      "category": "information_extraction",
+      "no_context": 2.047065176614901,
+      "retrieved": 2.2010639469798017,
+      "oracle": 0.31602259380061454
+    },
+    {
+      "instruction": "What city in Ireland is the band U2 from?",
+      "category": "closed_qa",
+      "no_context": 1.051852782567342,
+      "retrieved": 1.390217940012614,
+      "oracle": 1.2613394260406494
+    },
+    {
+      "instruction": "What type of cheeses can you use to make a grilled cheese sandwich.",
+      "category": "summarization",
+      "no_context": 2.9380801621303765,
+      "retrieved": 2.840254588793683,
+      "oracle": 2.840254588793683
+    },
+    {
+      "instruction": "Extract the names of Serbian political parties mentioned in the text and put them into a bulleted list.",
+      "category": "information_extraction",
+      "no_context": 2.2795753479003906,
+      "retrieved": 1.1804598490397136,
+      "oracle": 1.1804598490397136
+    },
+    {
+      "instruction": "What is the population of Miramar?",
+      "category": "information_extraction",
+      "no_context": 2.004315512520926,
+      "retrieved": 2.0522499084472656,
+      "oracle": 1.6530402047293526
+    },
+    {
+      "instruction": "How many seasons is Deadwood?",
+      "category": "summarization",
+      "no_context": 2.029356002807617,
+      "retrieved": 0.9626308441162109,
+      "oracle": 0.9626308441162109
+    },
+    {
+      "instruction": "How many national high school records does Shana Woods currently hold based on the paragraph?",
+      "category": "closed_qa",
+      "no_context": 1.4997964338822798,
+      "retrieved": 1.3939015648581765,
+      "oracle": 1.3939015648581765
+    },
+    {
+      "instruction": "Given a reference text about Sean Dunphy, tell me where he is buried.",
+      "category": "closed_qa",
+      "no_context": 2.9430664910210504,
+      "retrieved": 3.1549854278564453,
+      "oracle": 0.32265395588344997
+    },
+    {
+      "instruction": "What did Doctor Richard Hodes achieved",
+      "category": "summarization",
+      "no_context": 3.025929260253906,
+      "retrieved": 0.19055514335632323,
+      "oracle": 0.19055514335632323
+    },
+    {
+      "instruction": "Provide a comma separated list of all the universities listed in this passage",
+      "category": "information_extraction",
+      "no_context": 2.583140173623728,
+      "retrieved": 2.967749307321948,
+      "oracle": 0.49578759836596115
+    },
+    {
+      "instruction": "From the passage find parts of plant which can be used as scion. Display the results in comma separated format.",
+      "category": "information_extraction",
+      "no_context": 3.1452128092447915,
+      "retrieved": 4.983659956190321,
+      "oracle": 2.709490670098199
+    },
+    {
+      "instruction": "If the sponsor of the Burns and Allen show was Pee Wee Herman's Big Adventure, the show would be called what?",
+      "category": "closed_qa",
+      "no_context": 2.5537972450256348,
+      "retrieved": 2.8877334594726562,
+      "oracle": 2.564845561981201
+    },
+    {
+      "instruction": "Where is Smuggler Cove Shell Midden located?",
+      "category": "closed_qa",
+      "no_context": 3.4007628304617747,
+      "retrieved": 0.5568036351885114,
+      "oracle": 0.5568036351885114
+    },
+    {
+      "instruction": "Based on this text, where was Susan Eaton a professor?",
+      "category": "closed_qa",
+      "no_context": 1.221840500831604,
+      "retrieved": 0.93309086561203,
+      "oracle": 0.93309086561203
+    },
+    {
+      "instruction": "What does this text say about the first season of Billions?",
+      "category": "closed_qa",
+      "no_context": 3.403459087171053,
+      "retrieved": 3.403459087171053,
+      "oracle": 0.8358999151932566
+    },
+    {
+      "instruction": "What is The Silmarillion?",
+      "category": "information_extraction",
+      "no_context": 3.600588970302795,
+      "retrieved": 2.5169617078319098,
+      "oracle": 2.5169617078319098
+    },
+    {
+      "instruction": "How has McDonald's target audience changed over time?",
+      "category": "summarization",
+      "no_context": 3.3032689412434895,
+      "retrieved": 3.3032689412434895,
+      "oracle": 2.1855234781901043
+    },
+    {
+      "instruction": "Name some Nobel Prize winners",
+      "category": "information_extraction",
+      "no_context": 3.881664821079799,
+      "retrieved": 4.082108906337193,
+      "oracle": 1.9951515197753906
+    },
+    {
+      "instruction": "Which fruits are often infused with a sweetener prior to drying?",
+      "category": "information_extraction",
+      "no_context": 1.7975416441221495,
+      "retrieved": 0.33480670001055746,
+      "oracle": 0.33480670001055746
+    },
+    {
+      "instruction": "Given this paragraph, what are the potential advantages or disadvantages of using XGBoost versus a single decision tree?",
+      "category": "closed_qa",
+      "no_context": 2.7867792007770946,
+      "retrieved": 1.6941763695250167,
+      "oracle": 1.6941763695250167
+    },
+    {
+      "instruction": "Based on this paragraph about the potential Kontinental Hockey League expansion, how many divisions and how many conferences would the proposed league have?",
+      "category": "closed_qa",
+      "no_context": 2.1748355518687856,
+      "retrieved": 1.7692930048162288,
+      "oracle": 1.7692930048162288
+    },
+    {
+      "instruction": "Extract the two properties that are sufficient to show that a subset of Euclidean space is compact. Present these properties in a bullet list.",
+      "category": "information_extraction",
+      "no_context": 2.3464418736899773,
+      "retrieved": 2.587867178568026,
+      "oracle": 1.1717580469643198
+    },
+    {
+      "instruction": "From the passage provided, extract the number of bags of coffee S\u00e3o Paulo produced in 1888.",
+      "category": "information_extraction",
+      "no_context": 1.3057856241861978,
+      "retrieved": 1.2129302978515626,
+      "oracle": 1.2129302978515626
+    },
+    {
+      "instruction": "Please important statistics from this passage.",
+      "category": "information_extraction",
+      "no_context": 2.9435548909505207,
+      "retrieved": 3.019034830729167,
+      "oracle": 1.2957065836588542
+    },
+    {
+      "instruction": "Did Trump lose the 2020 presidential election?",
+      "category": "summarization",
+      "no_context": 2.944733870656867,
+      "retrieved": 1.9506376166092723,
+      "oracle": 1.9506376166092723
+    },
+    {
+      "instruction": "Give me some of the most famous characters Marvel Comics has produced from this list.",
+      "category": "summarization",
+      "no_context": 1.6688494924771584,
+      "retrieved": 1.1236660197629766,
+      "oracle": 1.1236660197629766
+    },
+    {
+      "instruction": "What are some interesting facts around Wilmer McLean's residencies when it comes to the American Civil War?",
+      "category": "summarization",
+      "no_context": 2.9688553348664315,
+      "retrieved": 2.405238982169859,
+      "oracle": 2.445468533423639
+    },
+    {
+      "instruction": "Extract the total annual return of S&P500 over the last 10 years, and place them in the format {Source} - {Percentage}",
+      "category": "information_extraction",
+      "no_context": 1.990730079444679,
+      "retrieved": 1.9831852268528294,
+      "oracle": 1.8433023401208826
+    },
+    {
+      "instruction": "What is the difference between the right and left side of the brain?",
+      "category": "summarization",
+      "no_context": null,
+      "retrieved": null,
+      "oracle": null
+    },
+    {
+      "instruction": "What does W stand for in the name W. Rex Black?",
+      "category": "information_extraction",
+      "no_context": 5.846230189005534,
+      "retrieved": 3.288994471232096,
+      "oracle": 2.753024101257324
+    },
+    {
+      "instruction": "Extract what previous provinces Kardzhali a part of in the past",
+      "category": "information_extraction",
+      "no_context": 3.5468150951244213,
+      "retrieved": 1.749889232494213,
+      "oracle": 1.749889232494213
+    },
+    {
+      "instruction": "Is there any benefit to pain?",
+      "category": "closed_qa",
+      "no_context": 5.0807106711647725,
+      "retrieved": 4.577401941472834,
+      "oracle": 4.331358476118608
+    },
+    {
+      "instruction": "Who is George R.R. Martin?",
+      "category": "information_extraction",
+      "no_context": 3.312194194990335,
+      "retrieved": 3.2641670777625644,
+      "oracle": 1.5764092514195394
+    },
+    {
+      "instruction": "How many times did Barton switch parties?",
+      "category": "information_extraction",
+      "no_context": 2.0763889948527017,
+      "retrieved": 1.5530920028686523,
+      "oracle": 1.9395243326822917
+    },
+    {
+      "instruction": "Given the paragraph around Star Trek starships, which is the fastest.",
+      "category": "closed_qa",
+      "no_context": 1.9629578223595252,
+      "retrieved": 2.2312501760629506,
+      "oracle": 1.8497214684119592
+    },
+    {
+      "instruction": "Extract all of the dates mentioned in this paragraph and list them using bullets in the format {Date} - {Description}",
+      "category": "information_extraction",
+      "no_context": 3.3134610406283675,
+      "retrieved": 3.409099973481277,
+      "oracle": 2.424859934839709
+    },
+    {
+      "instruction": "What is the Maareech Advanced Torpedo Defence System (ATDS)?",
+      "category": "information_extraction",
+      "no_context": 1.8686494498417294,
+      "retrieved": 0.4680474379966999,
+      "oracle": 0.4477789319794753
+    },
+    {
+      "instruction": "From this paragraph please summarize the notable California regions where pinot noir is produced.",
+      "category": "summarization",
+      "no_context": 3.4551083700997487,
+      "retrieved": 3.4925973074776784,
+      "oracle": 1.9713730130876814
+    },
+    {
+      "instruction": "Who was Manchester United's most successful manager?",
+      "category": "summarization",
+      "no_context": 1.7921636481034129,
+      "retrieved": 1.0973052978515625,
+      "oracle": 1.0973052978515625
+    },
+    {
+      "instruction": "What is the half-life of Iodine-125?",
+      "category": "summarization",
+      "no_context": 1.4032428965849035,
+      "retrieved": 1.3249258153578813,
+      "oracle": 0.2090614963980282
+    },
+    {
+      "instruction": "Is UBS a good bank",
+      "category": "summarization",
+      "no_context": 3.291728237219024,
+      "retrieved": 0.13362355817828261,
+      "oracle": 0.13362355817828261
+    },
+    {
+      "instruction": "What is Clemson University?",
+      "category": "closed_qa",
+      "no_context": 3.06026611328125,
+      "retrieved": 3.0824039713541667,
+      "oracle": 3.0824039713541667
+    },
+    {
+      "instruction": "Based on the following passage when do schools close and resume after summer holidays in the United States?",
+      "category": "information_extraction",
+      "no_context": 3.3784924884175145,
+      "retrieved": 3.4857607109602107,
+      "oracle": 0.3652001979739167
+    },
+    {
+      "instruction": "Who is the finest Indian cricketer right now?",
+      "category": "summarization",
+      "no_context": 2.6227477102568657,
+      "retrieved": 1.9272873618386008,
+      "oracle": 1.9272873618386008
+    },
+    {
+      "instruction": "How can Bernoulli's principle be derived from Newton's second law of motion?",
+      "category": "summarization",
+      "no_context": 2.920900487188083,
+      "retrieved": 2.920900487188083,
+      "oracle": 0.4038336454932369
+    },
+    {
+      "instruction": "Please restate this information using simple or non-scientific language wherever possible",
+      "category": "summarization",
+      "no_context": 3.385253277021585,
+      "retrieved": 3.6781698010631443,
+      "oracle": 3.099399841937822
+    },
+    {
+      "instruction": "What was the final name of Great Northern in this passage",
+      "category": "summarization",
+      "no_context": 4.680935106779399,
+      "retrieved": 4.792421441329153,
+      "oracle": 2.6850505628083883
+    },
+    {
+      "instruction": "Given the following paragraph about politicians, who was the last surviving person to have been a member of the Irish House of Commons?",
+      "category": "closed_qa",
+      "no_context": 5.723189883761936,
+      "retrieved": 0.596540609995524,
+      "oracle": 0.4489452573988173
+    },
+    {
+      "instruction": "Why did TSMC choose Arizona for its chip manufacturing",
+      "category": "summarization",
+      "no_context": 3.935258581283245,
+      "retrieved": 4.1058596347240695,
+      "oracle": 3.479890214635971
+    },
+    {
+      "instruction": "What is game of Cricket?",
+      "category": "summarization",
+      "no_context": 3.755670321189751,
+      "retrieved": 3.738397889218088,
+      "oracle": 3.6299262612552967
+    },
+    {
+      "instruction": "Who is Toto?",
+      "category": "closed_qa",
+      "no_context": 3.449857045368976,
+      "retrieved": 3.3598548245717246,
+      "oracle": 3.3598548245717246
+    },
+    {
+      "instruction": "What is relational database",
+      "category": "summarization",
+      "no_context": 3.5297786412614114,
+      "retrieved": 3.487201133470857,
+      "oracle": 3.4606258092301614
+    },
+    {
+      "instruction": "Tell me about the Walton Football Club",
+      "category": "summarization",
+      "no_context": 3.3052462064302883,
+      "retrieved": 3.4532603728465543,
+      "oracle": 0.07595102603618915
+    },
+    {
+      "instruction": "Give me the TLDR on using llamas to guard my livestock.",
+      "category": "summarization",
+      "no_context": 3.6680843646709738,
+      "retrieved": 3.913719470684345,
+      "oracle": 2.7667934711162863
+    },
+    {
+      "instruction": "Summarize the four basic principles of GAAP accounting",
+      "category": "summarization",
+      "no_context": 3.24523074127907,
+      "retrieved": 3.4701523891715116,
+      "oracle": 2.3655450510424236
+    },
+    {
+      "instruction": "Which Shakespeare play inspired West Side Story?",
+      "category": "closed_qa",
+      "no_context": 1.0524779637654622,
+      "retrieved": 0.5814773559570312,
+      "oracle": 0.5814773559570312
+    },
+    {
+      "instruction": "Given this paragraph about the town of Birkenhead, what the does the name Birkenhead probably mean?",
+      "category": "closed_qa",
+      "no_context": 4.235298743614783,
+      "retrieved": 0.7716857469998873,
+      "oracle": 0.7813958388108474
+    },
+    {
+      "instruction": "Can you please help me with a couple of points about analgesic drug, with the given text as a reference.",
+      "category": "summarization",
+      "no_context": 3.4536220791103602,
+      "retrieved": 1.8706889109568552,
+      "oracle": 1.8706889109568552
+    },
+    {
+      "instruction": "Give me a brief about Manchester City",
+      "category": "summarization",
+      "no_context": 2.721742221765351,
+      "retrieved": 2.721742221765351,
+      "oracle": 0.07174950315241228
+    },
+    {
+      "instruction": "How many full siblings did Fatemeh Pahlavi have?",
+      "category": "closed_qa",
+      "no_context": 2.0849456787109375,
+      "retrieved": 0.8002240152070017,
+      "oracle": 0.8597224842418324
+    },
+    {
+      "instruction": "In what year did Apple debut the 'Mac Operating System'?",
+      "category": "closed_qa",
+      "no_context": 3.0139192581176757,
+      "retrieved": 0.5975042343139648,
+      "oracle": 0.5975042343139648
+    },
+    {
+      "instruction": "Based on the following passage what is the more dominant force in the universe?",
+      "category": "information_extraction",
+      "no_context": 2.8364668952094183,
+      "retrieved": 2.8364668952094183,
+      "oracle": 0.7141297658284506
+    },
+    {
+      "instruction": "Extract the names of the founders of Genoa C.F.C from the text?",
+      "category": "information_extraction",
+      "no_context": 3.740694318498884,
+      "retrieved": 0.23033877781459264,
+      "oracle": 0.23033877781459264
+    },
+    {
+      "instruction": "Name the five plays of The Hill Town Plays by Lucy Thurber.",
+      "category": "information_extraction",
+      "no_context": 4.679130009242466,
+      "retrieved": 0.5610718727111816,
+      "oracle": 0.5610718727111816
+    },
+    {
+      "instruction": "Summarize the battle of P\u00e4vankhind.",
+      "category": "summarization",
+      "no_context": 3.559849789268092,
+      "retrieved": 3.4236032586348686,
+      "oracle": 3.4236032586348686
+    },
+    {
+      "instruction": "Who bred the famous Gone West racehorse?",
+      "category": "summarization",
+      "no_context": 4.834408124287923,
+      "retrieved": 1.779454231262207,
+      "oracle": 1.779454231262207
+    },
+    {
+      "instruction": "Who directed Terror Mountain, a American silent Western film?",
+      "category": "summarization",
+      "no_context": 3.673590087890625,
+      "retrieved": 2.2185827255249024,
+      "oracle": 2.298470115661621
+    },
+    {
+      "instruction": "Where is the Bulgan Volcanic Field located?",
+      "category": "closed_qa",
+      "no_context": 2.5914386749267577,
+      "retrieved": 0.6921846389770507,
+      "oracle": 0.6921846389770507
+    },
+    {
+      "instruction": "Extract the dates from the following.",
+      "category": "information_extraction",
+      "no_context": 2.4058483441670737,
+      "retrieved": 3.0508435567220054,
+      "oracle": 0.342212716738383
+    },
+    {
+      "instruction": "What's a famous music in Morocco",
+      "category": "summarization",
+      "no_context": 4.234603155226934,
+      "retrieved": 1.6179768395802332,
+      "oracle": 1.6179768395802332
+    },
+    {
+      "instruction": "How many cycling world championships has Peter Sagan won?",
+      "category": "closed_qa",
+      "no_context": 2.259053421020508,
+      "retrieved": 2.1986967086791993,
+      "oracle": 2.1986967086791993
+    },
+    {
+      "instruction": "Write down some points on Yugoslav Cup using given paragraph as a base.",
+      "category": "summarization",
+      "no_context": 3.5682777871890945,
+      "retrieved": 1.6432954437878666,
+      "oracle": 1.6432954437878666
+    },
+    {
+      "instruction": "Provide three bullets about Einstein from this paragraph that does not relate to physics",
+      "category": "information_extraction",
+      "no_context": 2.5601017600611637,
+      "retrieved": 2.4779946176629317,
+      "oracle": 2.4779946176629317
+    },
+    {
+      "instruction": "Extract all the names of people from this article about Robert Ball.",
+      "category": "information_extraction",
+      "no_context": 3.8966373177461846,
+      "retrieved": 3.9835638001907703,
+      "oracle": 0.8152016928029615
+    },
+    {
+      "instruction": "When was the 68th Division of People's Republic of China deactivated?",
+      "category": "summarization",
+      "no_context": 0.8931662054622874,
+      "retrieved": 0.8727422041051528,
+      "oracle": 1.0549580069149243
+    },
+    {
+      "instruction": "Based on the paragraph below, what are some key elements to consider in designing an OLTP system?",
+      "category": "summarization",
+      "no_context": 4.168415684853831,
+      "retrieved": 4.288965368783602,
+      "oracle": 2.870030556955645
+    },
+    {
+      "instruction": "Given this paragraph about books, what is the Poison Book Project?",
+      "category": "closed_qa",
+      "no_context": 3.4632687452362805,
+      "retrieved": 0.11143251744712271,
+      "oracle": 0.08264570119904309
+    },
+    {
+      "instruction": "What is Cincinnati style chili?",
+      "category": "information_extraction",
+      "no_context": 3.3511070033482144,
+      "retrieved": 3.4900927734375,
+      "oracle": 3.2020504324776784
+    },
+    {
+      "instruction": "What is MGMT's most popular album",
+      "category": "closed_qa",
+      "no_context": 3.3353104364304316,
+      "retrieved": 3.883960178920201,
+      "oracle": 4.415609450567336
+    },
+    {
+      "instruction": "What does kwon mean in taekwondo?",
+      "category": "closed_qa",
+      "no_context": 4.073057174682617,
+      "retrieved": 4.9534503391810825,
+      "oracle": 4.492396763392857
+    },
+    {
+      "instruction": "Extract the names of the Formula One teams Hamilton was a part of from the text. Separate them with a comma.",
+      "category": "information_extraction",
+      "no_context": 2.833402633666992,
+      "retrieved": 2.2655309041341147,
+      "oracle": 2.0929152170817056
+    },
+    {
+      "instruction": "Name the main characters of Feluda series by Satyajit Ray.",
+      "category": "information_extraction",
+      "no_context": 5.34744528065557,
+      "retrieved": 5.34744528065557,
+      "oracle": 2.5704113504161006
+    },
+    {
+      "instruction": "What is the play Esther?",
+      "category": "information_extraction",
+      "no_context": 2.7741145083778784,
+      "retrieved": 1.1484415154708059,
+      "oracle": 1.1368255615234375
+    },
+    {
+      "instruction": "Based on the paragraph below, describe 2 suitable applications of noble gases.",
+      "category": "summarization",
+      "no_context": 3.375894775390625,
+      "retrieved": 3.5755179850260417,
+      "oracle": 1.134848836263021
+    },
+    {
+      "instruction": "Given the following passage about Theodore Roosevelt, please list the main accomplishments during his presidency.",
+      "category": "summarization",
+      "no_context": 3.334436232043851,
+      "retrieved": 3.8224354405556955,
+      "oracle": 1.9080235881190146
+    },
+    {
+      "instruction": "What's changed and unchanged for IKEA pencils through the years?",
+      "category": "summarization",
+      "no_context": 4.031248569488525,
+      "retrieved": 1.9781219959259033,
+      "oracle": 1.8355176448822021
+    },
+    {
+      "instruction": "What is the highest-grossing film worldwide?",
+      "category": "information_extraction",
+      "no_context": 1.723455958896213,
+      "retrieved": 1.9310584598117404,
+      "oracle": 1.4217735926310222
+    },
+    {
+      "instruction": "Based on the information provided, what was the controversy surrounding the 2021 Abu Dhabi Grand Prix?",
+      "category": "closed_qa",
+      "no_context": 3.6220360833245353,
+      "retrieved": 3.608578243771115,
+      "oracle": 3.514895877322635
+    },
+    {
+      "instruction": "Given the reference text about Fidel Castro, tell me where he was born, where he studied, and when he was the leader of Cuba.",
+      "category": "closed_qa",
+      "no_context": 1.7321682634024784,
+      "retrieved": 2.792716716897899,
+      "oracle": 0.6517499726394127
+    },
+    {
+      "instruction": "From the passage note down the name of the countries which have most voting power. List the results in comma separated format.",
+      "category": "information_extraction",
+      "no_context": 2.0490740458170573,
+      "retrieved": 2.4251925150553384,
+      "oracle": 1.1928290049235026
+    },
+    {
+      "instruction": "Summarize the argument and tell me who won",
+      "category": "information_extraction",
+      "no_context": 3.8852304311899037,
+      "retrieved": 4.019507514105903,
+      "oracle": 1.4731548341930423
+    },
+    {
+      "instruction": "List the trim levels available for the F-150 Lightning.  Separate them with a comma.",
+      "category": "information_extraction",
+      "no_context": 2.64398463567098,
+      "retrieved": 0.19862035910288492,
+      "oracle": 0.21563422679901123
+    },
+    {
+      "instruction": "Given a reference text about Hackpad, what company acquired it?",
+      "category": "closed_qa",
+      "no_context": 1.7967130487615413,
+      "retrieved": 0.7135937864130194,
+      "oracle": 0.7135937864130194
+    },
+    {
+      "instruction": "Given the following paragraph, where did the L'Aquila earth occur?",
+      "category": "closed_qa",
+      "no_context": 2.2993592761811756,
+      "retrieved": 0.36299564724876765,
+      "oracle": 0.25369117373511907
+    },
+    {
+      "instruction": "What is the plot of the movie above suspicion",
+      "category": "summarization",
+      "no_context": 3.7277904262204142,
+      "retrieved": 0.09815033229850453,
+      "oracle": 0.10435252217851447
+    },
+    {
+      "instruction": "Given this paragraph about modern triathlon, what year did the two founders form mission bay triathlon.",
+      "category": "closed_qa",
+      "no_context": 4.192033408344656,
+      "retrieved": 4.192033408344656,
+      "oracle": 3.744627137115036
+    },
+    {
+      "instruction": "What would be the summary of the story of Oedipus, which serves as the basis for the psychoanalytic theory of the Oedipus complex?",
+      "category": "summarization",
+      "no_context": 2.9877076325593173,
+      "retrieved": 3.4263729519314237,
+      "oracle": 2.4087049696180554
+    },
+    {
+      "instruction": "What type of model is the Citroen C4 Cactus?",
+      "category": "closed_qa",
+      "no_context": 1.85579342312283,
+      "retrieved": 1.782976503725405,
+      "oracle": 1.782976503725405
+    },
+    {
+      "instruction": "Where are Himayalas located?",
+      "category": "closed_qa",
+      "no_context": 2.118403843470982,
+      "retrieved": 2.549322945731027,
+      "oracle": 1.8396304902576266
+    },
+    {
+      "instruction": "Who is Sasha? How does her life compare to Becky?",
+      "category": "closed_qa",
+      "no_context": 3.6857522943968415,
+      "retrieved": 1.5086678125525033,
+      "oracle": 1.5086678125525033
+    },
+    {
+      "instruction": "Given this paragraph about David Bowie, in which decade might you describe his music as having peaked?",
+      "category": "closed_qa",
+      "no_context": 4.154601097106934,
+      "retrieved": 2.940272649129232,
+      "oracle": 3.059859275817871
+    },
+    {
+      "instruction": "What is the average lifespan of a Golden Retriever?",
+      "category": "information_extraction",
+      "no_context": 0.8464074730873108,
+      "retrieved": 0.19934172928333282,
+      "oracle": 0.3283292055130005
+    },
+    {
+      "instruction": "What is the sign of the kiwi",
+      "category": "information_extraction",
+      "no_context": 4.194420610549133,
+      "retrieved": 4.333666851065751,
+      "oracle": 2.1489121982817014
+    },
+    {
+      "instruction": "How many years was Hutchinson's streak, and what caused it to end?",
+      "category": "closed_qa",
+      "no_context": 3.3729566301618306,
+      "retrieved": 2.8649505615234374,
+      "oracle": 2.7317986624581474
+    },
+    {
+      "instruction": "Who are the parents of Vivek Oberoi?",
+      "category": "information_extraction",
+      "no_context": 3.5258202185997596,
+      "retrieved": 0.8092010204608624,
+      "oracle": 0.8092010204608624
+    },
+    {
+      "instruction": "Please provide a bulleted list of the movies Tessa Thompson performed in from this passage.",
+      "category": "summarization",
+      "no_context": 3.7129035197513205,
+      "retrieved": 1.7295893279599472,
+      "oracle": 1.7295893279599472
+    },
+    {
+      "instruction": "What is celiac disease?",
+      "category": "information_extraction",
+      "no_context": 2.2358886173793246,
+      "retrieved": 2.3458047594342912,
+      "oracle": 2.3458047594342912
+    },
+    {
+      "instruction": "Based on the reference text, what colors do the Tampa Bay Rowdies wear and what stadium do they play in?",
+      "category": "closed_qa",
+      "no_context": 2.059660304676403,
+      "retrieved": 2.059660304676403,
+      "oracle": 1.3990025953813032
+    },
+    {
+      "instruction": "Given this paragraph about time travel, how practical is it",
+      "category": "closed_qa",
+      "no_context": 3.0940802940955527,
+      "retrieved": 3.0855064978966347,
+      "oracle": 3.0009793795072115
+    },
+    {
+      "instruction": "Did the Grateful Dead play at the original Woodstock concert?",
+      "category": "closed_qa",
+      "no_context": 3.497351569098395,
+      "retrieved": 3.582900588576858,
+      "oracle": 3.582900588576858
+    },
+    {
+      "instruction": "List the Hindi television series by Ekta Kapoor.",
+      "category": "information_extraction",
+      "no_context": 5.040614666325031,
+      "retrieved": 5.073410789565284,
+      "oracle": 0.45112156631922956
+    },
+    {
+      "instruction": "Extract the list of science fiction awards from the paragraph below in the form of bulleted list, each item should include award name and whom is it presented by.",
+      "category": "information_extraction",
+      "no_context": 2.458392539720857,
+      "retrieved": 0.6893953044762772,
+      "oracle": 0.6893953044762772
+    },
+    {
+      "instruction": "What is process mining?",
+      "category": "information_extraction",
+      "no_context": 3.14118796900699,
+      "retrieved": 4.205252797980058,
+      "oracle": 2.814586037083676
+    },
+    {
+      "instruction": "What are some of the uses of gilding metal?",
+      "category": "information_extraction",
+      "no_context": 5.791072591145833,
+      "retrieved": 4.448540751139323,
+      "oracle": 4.448540751139323
+    },
+    {
+      "instruction": "Given the passage below, tell me how many Grammy Awards, Emmy Awards, and Billboard Music Awards Taylor Swift has won and how many simultaneous entries she had on the Billboard Global 200 when she had the most simultaneous entries for an artist.",
+      "category": "closed_qa",
+      "no_context": 1.958308580186632,
+      "retrieved": 1.8774464925130208,
+      "oracle": 1.7893702189127605
+    },
+    {
+      "instruction": "Given a reference text about the blood hammer phenomenon, tell me the background of the term \"blood-hammer\".",
+      "category": "closed_qa",
+      "no_context": 3.3469960348946706,
+      "retrieved": 1.044726780482701,
+      "oracle": 1.044726780482701
+    },
+    {
+      "instruction": "Given these paragraphs about Hydrogen Storage, what are some of its use cases?",
+      "category": "closed_qa",
+      "no_context": 3.52109130859375,
+      "retrieved": 0.8820318603515624,
+      "oracle": 0.8820318603515624
+    },
+    {
+      "instruction": "What is the indigenous name for Dunk Island?",
+      "category": "closed_qa",
+      "no_context": 5.172027919603431,
+      "retrieved": 0.31521900840427564,
+      "oracle": 0.31521900840427564
+    },
+    {
+      "instruction": "Given the lineage of this historical military aircraft, when was the Avro Arrow first flown and what were the operating characteristics of that flight?",
+      "category": "information_extraction",
+      "no_context": 3.474232125789561,
+      "retrieved": 3.5471759552651263,
+      "oracle": 2.263398677744764
+    },
+    {
+      "instruction": "Fix the typos and grammar below",
+      "category": "information_extraction",
+      "no_context": 2.8391309171109587,
+      "retrieved": 3.0675846821553,
+      "oracle": 1.13462056340398
+    },
+    {
+      "instruction": "Given a reference text about the Parliamentary Commissioner for Standards, how is the position appointed?",
+      "category": "closed_qa",
+      "no_context": 1.4474563598632812,
+      "retrieved": 0.20954757928848267,
+      "oracle": 0.20954757928848267
+    }
+  ]
+}

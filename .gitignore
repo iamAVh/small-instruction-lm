@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Model weights. These are present locally but excluded from git on purpose:
+# artifacts/finetune/final/model.safetensors alone is 327 MB, well over GitHub's
+# 100 MB per-file hard limit, so a push would be rejected outright. Use Git LFS or a
+# release attachment if the weights need to be distributed via git. Everything needed
+# to regenerate them is committed -- `python -m src.train` reproduces the checkpoint
+# from the pinned versions and fixed seed.
+artifacts/
+
+# Scratch scripts used during development.
+_*.py
+
+.DS_Store
+.ipynb_checkpoints/
+
+# Training logs and reports ARE committed -- they are the evidence behind the
+# README's numbers, and each log is only ~100-200 KB.

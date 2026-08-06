@@ -1,0 +1,125 @@
+{
+  "checkpoint": "artifacts/scratch/final",
+  "validation": {
+    "loss": 5.845967409308933,
+    "perplexity": 345.83694588300034,
+    "n_examples": 722,
+    "n_supervised_tokens": 56276,
+    "per_category": {
+      "brainstorming": {
+        "loss": 5.671580146371646,
+        "perplexity": 290.49319368788304,
+        "n_tokens": 7266
+      },
+      "classification": {
+        "loss": 5.699052141131573,
+        "perplexity": 298.5842510648422,
+        "n_tokens": 3979
+      },
+      "closed_qa": {
+        "loss": 6.276822386069955,
+        "perplexity": 532.0951815730433,
+        "n_tokens": 2807
+      },
+      "creative_writing": {
+        "loss": 5.939356080242079,
+        "perplexity": 379.69036068009837,
+        "n_tokens": 6957
+      },
+      "general_qa": {
+        "loss": 5.737781472230335,
+        "perplexity": 310.37507089028014,
+        "n_tokens": 13388
+      },
+      "information_extraction": {
+        "loss": 6.160312379201253,
+        "perplexity": 473.57598701984466,
+        "n_tokens": 3300
+      },
+      "open_qa": {
+        "loss": 5.719121175405304,
+        "perplexity": 304.637082721102,
+        "n_tokens": 12078
+      },
+      "summarization": {
+        "loss": 6.143715841295975,
+        "perplexity": 465.78112795765713,
+        "n_tokens": 6501
+      }
+    }
+  },
+  "generations": [
+    {
+      "category": "open_qa",
+      "instruction": "Why do leaves change colour in autumn?",
+      "context": "",
+      "output": "In addition to the same number of people are very expensive, the majority of reasons.  It has been often considered the world in the end from the most common activity that they were involved in the United States, so they are usually around these factors such as a very good to learn, while their own.  If you have been used to create a good for children, there is not.  The main difference with humans are much of people often created, and the end.  They are some of others to perform less than others, the country, but they do not only to be able to be more difficult to have a better. ",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.7207207207207207,
+      "degenerate": false
+    },
+    {
+      "category": "closed_qa",
+      "instruction": "Based on the passage, how tall is the tower and when was it completed?",
+      "context": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France. It is 330 metres tall and was completed in 1889 as the centrepiece of the 1889 World's Fair.",
+      "output": "The first population is located in the United States",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 1.0,
+      "degenerate": false
+    },
+    {
+      "category": "brainstorming",
+      "instruction": "Give me five ideas for a weekend project I could build with a Raspberry Pi.",
+      "context": "",
+      "output": "1.\t you need a night- You should be easy to know how you are a few of your favorite to the park in the city. It's fun is that you can take on your first season, so you can also want to learn at all ages and go to make a day of the morning. Then you have something like to get a good option.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.7538461538461538,
+      "degenerate": false
+    },
+    {
+      "category": "classification",
+      "instruction": "Classify each of the following as either a fruit or a vegetable: carrot, apple, spinach, banana, potato.",
+      "context": "",
+      "output": "Wood: eggs, cat, cheese, blue",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 1.0,
+      "degenerate": false
+    },
+    {
+      "category": "summarization",
+      "instruction": "Summarise the following paragraph in one sentence.",
+      "context": "Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy. During this process, carbon dioxide and water are transformed into glucose and oxygen using energy captured from sunlight by the pigment chlorophyll. The oxygen is released into the atmosphere as a by-product.",
+      "output": "The sun has been used for the air by this idea that the natural activities that are not called red.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9,
+      "degenerate": false
+    },
+    {
+      "category": "information_extraction",
+      "instruction": "Extract the names of the planets mentioned in this passage as a comma-separated list.",
+      "context": "The inner solar system contains Mercury, Venus, Earth and Mars, while the outer solar system is dominated by the gas giants Jupiter and Saturn.",
+      "output": "South Africa\n\u2022 Europe\nBlack Jordan",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 1.0,
+      "degenerate": false
+    },
+    {
+      "category": "creative_writing",
+      "instruction": "Write a short poem about a lighthouse in a storm.",
+      "context": "",
+      "output": "The book\nI am a night, I am to get out of my favorite\n\n\n1.\n2. The kids\n3. But the beach is my mind",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.84,
+      "degenerate": false
+    },
+    {
+      "category": "general_qa",
+      "instruction": "What are some things to consider when adopting a rescue dog?",
+      "context": "",
+      "output": "-\ufffdreo\n- I've been an extra- A dog in a dog. It's dog, to the dog in a breed of dog, so that is important to learn about a breed that's dog!",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.78125,
+      "degenerate": false
+    }
+  ]
+}

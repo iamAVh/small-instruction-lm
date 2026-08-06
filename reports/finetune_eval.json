@@ -1,0 +1,125 @@
+{
+  "checkpoint": "artifacts/finetune/final",
+  "validation": {
+    "loss": 2.746175727082329,
+    "perplexity": 15.582924432276792,
+    "n_examples": 722,
+    "n_supervised_tokens": 56276,
+    "per_category": {
+      "brainstorming": {
+        "loss": 3.166075132124817,
+        "perplexity": 23.714226258462457,
+        "n_tokens": 7266
+      },
+      "classification": {
+        "loss": 1.6856755645139099,
+        "perplexity": 5.3960951116429134,
+        "n_tokens": 3979
+      },
+      "closed_qa": {
+        "loss": 1.9471783628657402,
+        "perplexity": 7.008883128335396,
+        "n_tokens": 2807
+      },
+      "creative_writing": {
+        "loss": 3.28814443939459,
+        "perplexity": 26.793101278394044,
+        "n_tokens": 6957
+      },
+      "general_qa": {
+        "loss": 3.1110137105166182,
+        "perplexity": 22.44378437317623,
+        "n_tokens": 13388
+      },
+      "information_extraction": {
+        "loss": 1.5994494432391542,
+        "perplexity": 4.950306249433066,
+        "n_tokens": 3300
+      },
+      "open_qa": {
+        "loss": 3.0653025153694338,
+        "perplexity": 21.44094722226048,
+        "n_tokens": 12078
+      },
+      "summarization": {
+        "loss": 1.9288219230905934,
+        "perplexity": 6.881398647627484,
+        "n_tokens": 6501
+      }
+    }
+  },
+  "generations": [
+    {
+      "category": "open_qa",
+      "instruction": "Why do leaves change colour in autumn?",
+      "context": "",
+      "output": "In the winter, leaves are shed during warmer seasons to get rid of their leaves.  From a seasonal perspective they are a good choice for keeping them moist.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9285714285714286,
+      "degenerate": false
+    },
+    {
+      "category": "closed_qa",
+      "instruction": "Based on the passage, how tall is the tower and when was it completed?",
+      "context": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France. It is 330 metres tall and was completed in 1889 as the centrepiece of the 1889 World's Fair.",
+      "output": "It was completed 8 September 1889.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 1.0,
+      "degenerate": false
+    },
+    {
+      "category": "brainstorming",
+      "instruction": "Give me five ideas for a weekend project I could build with a Raspberry Pi.",
+      "context": "",
+      "output": "- Raspberry Pi is great for your daily tasks and to get started developing things that are easy to use.  You could try building a small computer, a small box of electronics or a kitchen appliance while you live in the city.  I could also start a project by trying out a set of inexpensive starter components such as an alarm clock, a keyboard or a microcontroller.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.835820895522388,
+      "degenerate": false
+    },
+    {
+      "category": "classification",
+      "instruction": "Classify each of the following as either a fruit or a vegetable: carrot, apple, spinach, banana, potato.",
+      "context": "",
+      "output": "Peel (or banana) is a plant that grows in arid climates and has a large range of plants including spinach, bananas; kale can also be used to grow vegetables such as broccoli, kale are usually considered fruit.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9459459459459459,
+      "degenerate": false
+    },
+    {
+      "category": "summarization",
+      "instruction": "Summarise the following paragraph in one sentence.",
+      "context": "Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy. During this process, carbon dioxide and water are transformed into glucose and oxygen using energy captured from sunlight by the pigment chlorophyll. The oxygen is released into the atmosphere as a by-product.",
+      "output": "The first step is to make sure you are using solar panels. A green plant has 2 large photovoltaic panels attached on top of it. It is important that they not disturb the environment or cause any damage.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9736842105263158,
+      "degenerate": false
+    },
+    {
+      "category": "information_extraction",
+      "instruction": "Extract the names of the planets mentioned in this passage as a comma-separated list.",
+      "context": "The inner solar system contains Mercury, Venus, Earth and Mars, while the outer solar system is dominated by the gas giants Jupiter and Saturn.",
+      "output": "Mercury (Latin for \"star-shaped planet\"), Venus(1), Neptune are all planets with planets in their outer solar system.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9411764705882353,
+      "degenerate": false
+    },
+    {
+      "category": "creative_writing",
+      "instruction": "Write a short poem about a lighthouse in a storm.",
+      "context": "",
+      "output": "A lighthouse in the storm is a sign of hope to get some sunshine before the sun sets on July 26, 2019",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.9545454545454546,
+      "degenerate": false
+    },
+    {
+      "category": "general_qa",
+      "instruction": "What are some things to consider when adopting a rescue dog?",
+      "context": "",
+      "output": "1. You should adopt a rescue dog before you start petting a cat or kitten. It's important that you don't pet the animal from the inside. In addition, you can be a licensed professional if you have any questions about who you need help with puppy adoption. For example please contact your vet immediately so he can know what to do with your dog.",
+      "repeated_ngram_ratio": 0.0,
+      "distinct_token_ratio": 0.84375,
+      "degenerate": false
+    }
+  ]
+}

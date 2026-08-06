@@ -1,0 +1,416 @@
+{
+  "overall_score": 0.7931034482758621,
+  "checks_passed": 46,
+  "checks_total": 58,
+  "prompts_fully_passed": 6,
+  "prompts_total": 15,
+  "by_category": {
+    "brainstorming": 0.8333,
+    "classification": 0.75,
+    "closed_qa": 0.8333,
+    "creative_writing": 0.75,
+    "information_extraction": 0.625,
+    "instruction_format": 1.0,
+    "open_qa": 0.6667,
+    "summarization": 0.775
+  },
+  "results": [
+    {
+      "id": "closed_qa_capital",
+      "category": "closed_qa",
+      "instruction": "Using only the passage below, what is the capital of Australia?",
+      "output": "The capital of Australia is Canberra, but Sydney and Melbourne are considerably larger cities",
+      "checks": [
+        {
+          "name": "mentions_canberra",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 3,
+      "score": 1.0
+    },
+    {
+      "id": "closed_qa_year",
+      "category": "closed_qa",
+      "instruction": "According to the passage, in what year was the company founded?",
+      "output": "The company started in 1946.",
+      "checks": [
+        {
+          "name": "mentions_1947",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "extract_list",
+      "category": "information_extraction",
+      "instruction": "List the three colours mentioned in the passage, separated by commas.",
+      "output": "Red is blue; yellow represents the first colour to be highlighted.",
+      "checks": [
+        {
+          "name": "mentions_all_three",
+          "passed": false
+        },
+        {
+          "name": "uses_commas",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "extract_names",
+      "category": "information_extraction",
+      "instruction": "Extract the names of the two scientists mentioned in this passage.",
+      "output": "Marie Curie",
+      "checks": [
+        {
+          "name": "mentions_curie",
+          "passed": true
+        },
+        {
+          "name": "mentions_bohr",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "classify_single",
+      "category": "classification",
+      "instruction": "Is the following sentence positive or negative in sentiment? Answer with one word.",
+      "output": "It's a wonderful movie, but I can't recommend it to a lot of people. It's a bit of an afterthought for me. But the main point is that I'm not sure if I should get away from this life and enjoy myself again.",
+      "checks": [
+        {
+          "name": "says_positive",
+          "passed": false
+        },
+        {
+          "name": "is_short",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 4,
+      "score": 0.5
+    },
+    {
+      "id": "classify_animal",
+      "category": "classification",
+      "instruction": "Classify the following as either a mammal or a bird: eagle.",
+      "output": "Eagle is an animal that is a bird.",
+      "checks": [
+        {
+          "name": "says_bird",
+          "passed": true
+        },
+        {
+          "name": "is_short",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 4,
+      "score": 1.0
+    },
+    {
+      "id": "summarize_one_sentence",
+      "category": "summarization",
+      "instruction": "Summarise the following passage in a single sentence.",
+      "output": "The building will include a parking lot, a kitchen area, a large auditorium, and a few other things to consider before deciding whether or not it will be suitable for the majority vote of voters.",
+      "checks": [
+        {
+          "name": "at_most_two_sentences",
+          "passed": true
+        },
+        {
+          "name": "mentions_library",
+          "passed": false
+        },
+        {
+          "name": "is_shorter_than_source",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 5,
+      "score": 0.8
+    },
+    {
+      "id": "summarize_brief",
+      "category": "summarization",
+      "instruction": "Summarise this in under 20 words.",
+      "output": "Rainfall across the region was significantly above average this spring, leading to flooding in low-lying areas and delaying the planting season for many farmers, who now expect a reduced harvest.",
+      "checks": [
+        {
+          "name": "under_25_words",
+          "passed": false
+        },
+        {
+          "name": "mentions_topic",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "brainstorm_three",
+      "category": "brainstorming",
+      "instruction": "Give exactly three ideas for reducing household energy use. Number them 1, 2, 3.",
+      "output": "1) Reduce the use of fossil fuels by 20% in some cities and towns\n2) Improve your commute to work by increasing your commuting time by 5%\n3), reduce your consumption as a consumer by 50%",
+      "checks": [
+        {
+          "name": "has_three_items",
+          "passed": true
+        },
+        {
+          "name": "is_numbered",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 4,
+      "score": 1.0
+    },
+    {
+      "id": "brainstorm_five",
+      "category": "brainstorming",
+      "instruction": "List five items someone should pack for a camping trip.",
+      "output": "- Campfire - Campfires, camping spots and campfires are all things camping.  Campfire is often a place to stay in the sun during the day, while camping may be more convenient or less relaxing.",
+      "checks": [
+        {
+          "name": "has_five_items",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 2,
+      "n_checks": 3,
+      "score": 0.6666666666666666
+    },
+    {
+      "id": "open_qa_water",
+      "category": "open_qa",
+      "instruction": "What is the chemical formula for water?",
+      "output": "The formula for water is \"water-based\".",
+      "checks": [
+        {
+          "name": "mentions_h2o",
+          "passed": false
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": false
+        }
+      ],
+      "n_passed": 1,
+      "n_checks": 3,
+      "score": 0.3333333333333333
+    },
+    {
+      "id": "open_qa_sun",
+      "category": "open_qa",
+      "instruction": "Why does the sun appear to rise in the east?",
+      "output": "The sun has a very bright, blue sky.  The sun is usually visible from the eastern horizon.  The northern hemisphere appears red when the sun shines brightest on the east side of Earth.",
+      "checks": [
+        {
+          "name": "mentions_rotation",
+          "passed": true
+        },
+        {
+          "name": "is_substantive",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 4,
+      "score": 1.0
+    },
+    {
+      "id": "creative_short",
+      "category": "creative_writing",
+      "instruction": "Write a two-line rhyming couplet about rain.",
+      "output": "Rain is always the most important thing to remember when you're in a storm. Rain is also a great weather to experience during rainy times.  It's also important that you not only be aware of the weather but also know how to prepare yourself for all the elements and what are important to you in the event that you fall out of a storm.",
+      "checks": [
+        {
+          "name": "has_content",
+          "passed": false
+        },
+        {
+          "name": "mentions_rain",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 3,
+      "n_checks": 4,
+      "score": 0.75
+    },
+    {
+      "id": "format_uppercase",
+      "category": "instruction_format",
+      "instruction": "Reply with the single word YES in capital letters and nothing else.",
+      "output": "yes",
+      "checks": [
+        {
+          "name": "contains_yes",
+          "passed": true
+        },
+        {
+          "name": "is_very_short",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 4,
+      "n_checks": 4,
+      "score": 1.0
+    },
+    {
+      "id": "format_no_list",
+      "category": "instruction_format",
+      "instruction": "Answer in one plain sentence without using a list: what is a bicycle?",
+      "output": "A bike is a personal object, a vehicle, or a bicycle.",
+      "checks": [
+        {
+          "name": "no_bullets",
+          "passed": true
+        },
+        {
+          "name": "at_most_two_sentences",
+          "passed": true
+        },
+        {
+          "name": "mentions_bicycle_concept",
+          "passed": true
+        },
+        {
+          "name": "non_degenerate",
+          "passed": true
+        },
+        {
+          "name": "does_not_echo_instruction",
+          "passed": true
+        }
+      ],
+      "n_passed": 5,
+      "n_checks": 5,
+      "score": 1.0
+    }
+  ]
+}

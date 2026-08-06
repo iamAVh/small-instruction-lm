@@ -1,0 +1,27 @@
+{
+  "checkpoint": "artifacts/finetune/final",
+  "n_val_examples": 722,
+  "modes": {
+    "bf16": {
+      "footprint_bytes": 163825152,
+      "footprint_mb": 156.23583984375,
+      "loss": 2.747377153093334,
+      "perplexity": 15.601657413909653,
+      "sample": "1) Take a knife, clean off a sharp object and cut through a small hole in the center of your mouth.   If you have a large hole in that hole, be sure not to use a kitchen knife or a tool to remove it.  \n2). Make sure to cover"
+    },
+    "int8": {
+      "footprint_bytes": 121357824,
+      "footprint_mb": 115.73583984375,
+      "loss": 2.749887979838104,
+      "perplexity": 15.640879692174277,
+      "sample": "1) Take a knife or spatula and stick it into the bowl and place on a baking sheet or plate to coat all the filling. \n2). \n3) Place a food bag on top of your plate and let it sit overnight."
+    },
+    "int4": {
+      "footprint_bytes": 100124160,
+      "footprint_mb": 95.48583984375,
+      "loss": 2.7873098297628887,
+      "perplexity": 16.237279947094304,
+      "sample": "1) Take a knife out of a pot and use it to cut through the grime in a dish.\n2) Set aside water and bring to a boil.   If necessary, use your hand to rub the grime on to a plate. \n3). Cook until the gr"
+    }
+  }
+}
