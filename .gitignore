@@ -6,8 +6,8 @@ venv/
 
 # Model weights. These are present locally but excluded from git on purpose:
 # artifacts/finetune/final/model.safetensors alone is 327 MB, well over GitHub's
-# 100 MB per-file hard limit, so a push would be rejected outright. Use Git LFS or a
-# release attachment if the weights need to be distributed via git. Everything needed
+# 100 MB per-file hard limit, so a push would be rejected outright. They are mirrored
+# on Google Drive instead -- see the README. Everything needed
 # to regenerate them is committed -- `python -m src.train` reproduces the checkpoint
 # from the pinned versions and fixed seed.
 artifacts/

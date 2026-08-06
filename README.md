@@ -54,6 +54,26 @@ python -c "import torch; print(torch.__version__, torch.cuda.is_available())"
 pytest tests/
 ```
 
+## Pre-trained checkpoints
+
+Trained weights are **not in this repo** — `artifacts/finetune/final/model.safetensors`
+alone is 327 MB, past GitHub's 100 MB per-file limit. They are mirrored here instead:
+
+**[→ Checkpoints on Google Drive](https://drive.google.com/drive/folders/1GHbPpIIQo9xMWcTtFC9ZY5h26ETqwIct?usp=drive_link)**
+
+Download the `artifacts/` folder from there into the repo root, so the layout matches
+what the commands below expect:
+
+```
+artifacts/finetune/final    primary model -- full fine-tune of distilgpt2
+artifacts/lora/final        LoRA r=16 adapter
+artifacts/scratch/final     from-scratch minGPT
+```
+
+You do not need them to reproduce the results — training the primary model takes about
+three minutes on one GPU, and the seed and library versions are pinned, so
+`python -m src.train` regenerates the checkpoint the numbers in this README came from.
+
 ## Quickstart
 
 ```bash
@@ -157,7 +177,7 @@ src/
   train.py         training entry point (config block at top)
   generate.py      inference entry point
 tests/             the 10 required scenarios (99 tests)
-artifacts/         checkpoints
+artifacts/         checkpoints (gitignored -- see Pre-trained checkpoints above)
 reports/           metrics, eval reports, curves
 ```
 
